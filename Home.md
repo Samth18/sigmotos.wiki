@@ -4,346 +4,282 @@
 
 **Sistema Inteligente de Gestión para Talleres de Motos (SIG-Motos)** es una solución tecnológica integral diseñada para digitalizar y optimizar los procesos operativos de **empresas medianas y grandes de talleres de motocicletas** en Colombia. Este sistema minimiza el tiempo de registro de vehículos y errores humanos mediante automatización del ingreso vía visión artificial, gestión inteligente de inventarios, trazabilidad completa de mantenimientos y control optimizado de órdenes de trabajo.
 
-El proyecto integra tecnologías IoT (ESP32-CAM), visión artificial (OCR para placas), microservicios backend y interfaz web responsive, permitiendo reducir tiempos de atención en un 40% y generar reportes automatizados. Desarrollado bajo metodología XP con pruebas unitarias y CI/CD durante el **periodo académico 2026-1 de la Universidad del Valle**.
+El proyecto integra tecnologías **IoT (ESP32-CAM)**, **visión artificial (OCR para placas)**, **microservicios backend** y **interfaz web responsive**, permitiendo reducir tiempos de atención en un **40%** y generar reportes automatizados.
 
-**Objetivo principal**: Convertir procesos manuales en flujos automatizados para empresas medianas y grandes.
+Desarrollado bajo **metodología XP con pruebas unitarias y CI/CD** durante el **periodo académico 2026-1 de la Universidad del Valle**.
 
-**Público objetivo**: Empresas medianas y grandes de talleres de motos, enfocadas en minimizar tiempo de registro y errores humanos.
+**Objetivo principal:**
+Convertir procesos manuales en flujos automatizados para empresas medianas y grandes.
 
-***
+**Público objetivo:**
+Empresas medianas y grandes de talleres de motos enfocadas en minimizar tiempo de registro y errores humanos.
 
-## CASO DE ESTUDIO
+---
 
-### 1. DATOS GENERALES
+# Caso de Estudio
 
-| Campo | Detalle |
-|-------|---------|
+## 1. Datos Generales
+
+| Campo                   | Detalle                                                           |
+| ----------------------- | ----------------------------------------------------------------- |
 | **Nombre del proyecto** | Sistema Inteligente de Gestión para Talleres de Motos (SIG-Motos) |
-| **Patrocinador** | Secretaría General Nacional de Proyectos - SGNP |
-| **Dueño del proyecto** | [Profesor/Tutor Académico - Nombre a definir] |
-| **Líder del equipo** | Samuel Escobar Rivera (2266363) |
-| **Cliente** | **Empresas medianas y grandes** de Talleres de Motocicletas |
-| **Responsable técnico** | Equipo de desarrollo Universidad del Valle |
-| **Fecha de inicio** | Marzo 2026 |
-| **Fecha finalización** | **Junio 2026 (4 meses - Periodo académico 2026-1)** |
-| **Fecha acta** | 14 de marzo de 2026 |
-| **Lugar** | Cali, Valle del Cauca, Colombia |
+| **Patrocinador**        | Secretaría General Nacional de Proyectos - SGNP                   |
+| **Dueño del proyecto**  | Profesor/Tutor Académico (Por definir)                            |
+| **Líder del equipo**    | Samuel Escobar Rivera (2266363)                                   |
+| **Cliente**             | Empresas medianas y grandes de Talleres de Motocicletas           |
+| **Responsable técnico** | Equipo de desarrollo Universidad del Valle                        |
+| **Fecha de inicio**     | Marzo 2026                                                        |
+| **Fecha finalización**  | Junio 2026 (Periodo académico 2026-1)                             |
+| **Fecha del acta**      | 14 de marzo de 2026                                               |
+| **Lugar**               | Cali, Valle del Cauca, Colombia                                   |
 
-#### **INTEGRANTES DEL EQUIPO DE DESARROLLO**
+### Integrantes del Equipo de Desarrollo
 
-| Nombre | Código |
-|--------|--------|
-| Juan David Pérez Valencia | 2266289 |
-| Joseph David Herrera Libreros | 2266309 |
-| Juan David Cuellar López | 2266087 |
-| César David Peñaranda Melo | 2266265 |
-| Jhonatan Andrés Diosa Garzón | 2259535 |
-| **Samuel Escobar Rivera** *(Líder/Orientador)* | 2266363 |
+| Nombre                            | Código  |
+| --------------------------------- | ------- |
+| Juan David Pérez Valencia         | 2266289 |
+| Joseph David Herrera Libreros     | 2266309 |
+| Juan David Cuellar López          | 2266087 |
+| César David Peñaranda Melo        | 2266265 |
+| Jhonatan Andrés Diosa Garzón      | 2259535 |
+| **Samuel Escobar Rivera (Líder)** | 2266363 |
 
-### 2. DEFINICIÓN DEL PROBLEMA
+---
 
-> Empresas medianas y grandes de talleres de motocicletas enfrentan ineficiencias en registro de ingreso, falta de trazabilidad mantenimientos y procesos manuales propensos a errores humanos. Desconexión entre llegada vehículo y gestión datos retrasa atención y control inventarios.
+## 2. Definición del Problema
 
-### 3. OBJETIVOS Y CRITERIOS DE ÉXITO
+Empresas medianas y grandes de talleres de motocicletas enfrentan **ineficiencias en el registro de ingreso de vehículos**, falta de **trazabilidad de mantenimientos** y **procesos manuales propensos a errores humanos**.
 
-| Objetivo | Criterios de evaluación |
-|----------|-------------------------|
-| Automatizar ingreso vehículos mediante visión artificial | Tasa éxito OCR > 95% captura placas ESP32-CAM |
-| Sistema gestión historial/servicios **minimización errores** | Integridad datos + tiempo consulta < 2s |
-| Calidad técnica software (XP) periodo académico | Cobertura pruebas > 85% + CI/CD |
+La desconexión entre la llegada del vehículo y la gestión digital de los datos **retrasa la atención al cliente y dificulta el control de inventarios y servicios realizados**.
 
-### 4. ALCANCE DEL PROYECTO
+---
 
-#### **DENTRO DEL ALCANCE** *(Periodo 2026-1)*
-- Firmware ESP32-CAM + OCR registro automatizado
-- Interfaz web responsive (inventarios/clientes medianos-grandes)
-- Automatización flujos mantenimiento **reducción errores**
-- Microservicios backend APIs REST escalables
+## 3. Objetivos y Criterios de Éxito
 
-#### **FUERA DEL ALCANCE**
-- Reparación física/venta repuestos
-- Integración ERP externos
-- App móvil nativa
-- Soporte hardware motocicletas
+| Objetivo                                                    | Criterios de evaluación            |
+| ----------------------------------------------------------- | ---------------------------------- |
+| Automatizar ingreso de vehículos mediante visión artificial | Tasa de éxito OCR > 95%            |
+| Sistema de gestión de historial y servicios                 | Tiempo de consulta < 2s            |
+| Calidad técnica del software (XP)                           | Cobertura de pruebas > 85% + CI/CD |
 
-### 5. SUPOSICIONES
+---
 
-- ✅ Wi-Fi constante talleres medianos/grandes
-- ✅ Usuarios conocimientos básicos web
-- ✅ Servidores soportan concurrencia empresas medianas
-- ✅ Placas legibles OCR (>95%)
+## 4. Alcance del Proyecto
 
-### 6. RESTRICCIONES
+### Dentro del Alcance (Periodo 2026-1)
 
-| Restricción | Detalle |
-|-------------|---------|
-| **Duración** | **4 meses periodo académico 2026-1** |
-| **Presupuesto** | Recursos universitarios/SGNP |
-| **Cronograma** | Alineado calendario académico |
-| **Tecnología** | Microservicios + seguridad |
+* Firmware **ESP32-CAM** con OCR para registro automatizado
+* Interfaz **web responsive**
+* Automatización de flujos de mantenimiento
+* Backend basado en **microservicios y APIs REST**
 
-### 7. RIESGOS PRINCIPALES
+### Fuera del Alcance
 
-| Riesgo | Impacto | Probabilidad | Dueño | Mitigación |
-|--------|---------|--------------|-------|------------|
-| Retraso académico | Incumplimiento periodo 2026-1 | Alta | Samuel Escobar | Hitos semanales |
-| Fallo Wi-Fi | Retraso IoT | Media | Joseph Herrera | Testing local |
-| Sobrecarga equipo estudiantes | Calidad código | Media | Juan Pérez | Rotación tareas |
+* Reparación física de motocicletas
+* Venta de repuestos
+* Integración con ERP externos
+* Aplicación móvil nativa
+* Soporte hardware motocicletas
 
-### 8. Matriz de Identificación de Riesgos
+---
 
-| # | Categoría | Riesgo | Impacto Cuantificable | Señal Temprana |
-|---|---|---|---|---|
-| 1 | Técnicos | Precisión del OCR en lectura de placas | +25% tiempo de registro | Alta tasa de lecturas incorrectas |
-| 2 | Técnicos | Limitaciones hardware ESP32-CAM | -15% a 20% eficacia registro | Imágenes borrosas o procesamiento lento |
-| 3 | Técnicos | Datos insuficientes entrenamiento OCR | +20% tiempo de desarrollo | Baja precisión en fase de validación |
-| 4 | Técnicos | Latencia y estabilidad de conexión | Aumento tiempo de respuesta | Retrasos constantes envío de imágenes |
-| 5 | Técnicos | Inconsistencia en calidad de captura | Errores identificación de placa | Capturas borrosas o poca luz |
-| 6 | Técnicos | Sincronización de datos y concurrencia | Fallos en experiencia de usuario | Consultas BD sin resultados correctos |
-| 7 | Operativos | Cobertura insuficiente pruebas de carga | Cuellos de botella en atención | Time-out >10 peticiones simultáneas |
-| 8 | Operativos | Discrepancia entorno vs hardware real | Baja adopción de usuarios | Feedback negativo pruebas de usuario |
-| 9 | Operativos | Fugas flujo edge cases inventario | Descuadres stock físico/digital | Stock negativo en pruebas funcionales |
-| 10 | Operativos | Interfaz compleja para usuarios | Errores en registros o retrasos | Necesidad frecuente de soporte |
-| 11 | Operativos | Lentitud interfaz en alta carga | Retrasos en atención de clientes | Frontend con carga lenta de datos |
-| 12 | Operativos | Compatibilidad con navegadores | Funciones no disponibles | Errores visuales en equipos antiguos |
-| 13 | Externos | Interrupción del proveedor de nube | Caída total del sistema SIG-MOTOS | Alertas inactividad panel de salud |
-| 14 | Externos | Modificación de APIs de terceros | Desconfiguración de funciones | Comunicados depreciación versiones |
-| 15 | Externos | Saturación de red por ataques DDoS | Bloqueo del tráfico legítimo | Aumento anómalo de peticiones logs |
-| 16 | Humanos | Retraso compromisos académicos | +25% tiempos de entrega | Commits <1/semana por integrante |
-| 17 | Humanos | Desbalance en carga laboral | +30% errores de código | Pendientes Trello >3 por integrante |
-| 18 | Humanos | Fallas comunicación asincrónica | -20% entregas planificadas | Issues duplicados en GitHub |
+## 5. Suposiciones
+
+* Wi-Fi constante en talleres medianos/grandes
+* Usuarios con conocimientos básicos de uso web
+* Servidores capaces de soportar concurrencia
+* Placas legibles para OCR (>95%)
+
+---
+
+## 6. Restricciones
+
+| Restricción | Detalle                            |
+| ----------- | ---------------------------------- |
+| Duración    | 4 meses (Periodo académico 2026-1) |
+| Presupuesto | Recursos universitarios / SGNP     |
+| Cronograma  | Alineado al calendario académico   |
+| Tecnología  | Microservicios + seguridad         |
+
+---
+
+## 7. Riesgos Principales
+
+| Riesgo                | Impacto                    | Probabilidad | Dueño          | Mitigación         |
+| --------------------- | -------------------------- | ------------ | -------------- | ------------------ |
+| Retraso académico     | Incumplimiento del periodo | Alta         | Samuel Escobar | Hitos semanales    |
+| Fallo Wi-Fi           | Retraso IoT                | Media        | Joseph Herrera | Testing local      |
+| Sobrecarga del equipo | Baja calidad de código     | Media        | Juan Pérez     | Rotación de tareas |
+
+---
+
+## 8. Matriz de Identificación de Riesgos
+
+| #  | Categoría  | Riesgo                                 | Impacto Cuantificable      | Señal Temprana                 |
+| -- | ---------- | -------------------------------------- | -------------------------- | ------------------------------ |
+| 1  | Técnicos   | Precisión del OCR en lectura de placas | +25% tiempo registro       | Alta tasa lecturas incorrectas |
+| 2  | Técnicos   | Limitaciones hardware ESP32-CAM        | -15% a 20% eficacia        | Imágenes borrosas              |
+| 3  | Técnicos   | Datos insuficientes entrenamiento OCR  | +20% desarrollo            | Baja precisión                 |
+| 4  | Técnicos   | Latencia conexión IoT                  | Mayor tiempo respuesta     | Retrasos envío imágenes        |
+| 5  | Técnicos   | Baja calidad captura                   | Errores identificación     | Imágenes borrosas              |
+| 6  | Técnicos   | Concurrencia base datos                | Fallos experiencia usuario | Registros duplicados           |
+| 7  | Operativos | Falta pruebas carga                    | Cuellos de botella         | Timeout >10 peticiones         |
+| 8  | Operativos | Diferencia entorno real                | Baja adopción              | Feedback negativo              |
+| 9  | Operativos | Edge cases inventario                  | Descuadre stock            | Stock negativo                 |
+| 10 | Operativos | Interfaz compleja                      | Errores de registro        | Soporte frecuente              |
+| 11 | Operativos | Lentitud interfaz                      | Retrasos atención          | Carga lenta                    |
+| 12 | Operativos | Compatibilidad navegadores             | Funciones no disponibles   | Errores visuales               |
+| 13 | Externos   | Caída proveedor nube                   | Sistema inactivo           | Alertas proveedor              |
+| 14 | Externos   | Cambio APIs                            | Desconfiguración           | Avisos depreciación            |
+| 15 | Externos   | Ataque DDoS                            | Bloqueo tráfico            | Picos logs                     |
+| 16 | Humanos    | Retraso académico                      | +25% tiempos entrega       | Pocos commits                  |
+| 17 | Humanos    | Desbalance tareas                      | +30% errores               | Pendientes Trello              |
+| 18 | Humanos    | Mala comunicación                      | -20% productividad         | Issues duplicados              |
 
 ---
 
 # Descripción Detallada de los Riesgos
 
----
+## Riesgos Técnicos
 
-# Riesgos Técnicos
+### 1. Precisión del OCR en la lectura de placas
 
-## 1. Precisión del OCR en la lectura de placas
-Debido a condiciones ambientales como baja iluminación o suciedad en las placas en motocicletas, podría ocurrir una baja precisión en el reconocimiento OCR de las placas, lo que impactaría el registro automático de los vehículos en el sistema generando errores o la necesidad de corrección manual, incrementando hasta en un **25% el tiempo de registro**.
+Debido a condiciones ambientales como baja iluminación o suciedad en las placas, podría presentarse baja precisión en el reconocimiento OCR.
 
-**Señal temprana:**  
-Alta tasa de lecturas incorrectas o fallidas del OCR durante las pruebas del sistema.
+**Impacto:** incremento del 25% en el tiempo de registro.
+**Señal temprana:** alta tasa de lecturas incorrectas.
 
----
+### 2. Limitaciones de hardware ESP32-CAM
 
-## 2. Limitaciones de hardware (ESP32-CAM)
-Debido a que las capacidades del dispositivo **ESP32-CAM** para procesar, almacenar y capturar imágenes son muy limitadas, podría ocurrir que el modelo OCR se vea limitado, reduciendo la eficacia del proceso de registro entre un **15% y un 20%**.
+Las capacidades limitadas del dispositivo podrían reducir la eficacia del proceso de registro.
 
-**Señal temprana:**  
-Imágenes borrosas o tiempos de procesamiento prolongados durante las pruebas.
+**Impacto:** reducción entre 15% y 20%.
+**Señal temprana:** imágenes borrosas o procesamiento lento.
 
----
+### 3. Datos insuficientes para entrenamiento
 
-## 3. Datos reales insuficientes para el entrenamiento
-Debido a la falta de imágenes reales de matrículas disponibles para entrenar y probar un modelo OCR, podría ocurrir una precisión deficiente del sistema, incrementando el **tiempo de desarrollo en aproximadamente un 20%**.
+La falta de datos reales podría afectar el rendimiento del modelo OCR.
 
-**Señal temprana:**  
-Resultados de baja precisión en las pruebas del modelo OCR durante la fase de validación.
+**Impacto:** aumento del tiempo de desarrollo en 20%.
 
----
+### 4. Latencia en la conexión IoT
 
-## 4. Latencia y Estabilidad de la Conexión (IoT - Servidor)
-Debido a que el sistema depende de la conexión WiFi para que el ESP32-CAM envíe las imágenes al servidor, podría ocurrir que la señal en el taller sea débil o la imagen muy grande, aumentando el **tiempo de respuesta del sistema**.
+Dependencia de la conexión Wi-Fi para envío de imágenes.
 
-**Señal temprana:**  
-Retrasos constantes en el envío de imágenes o pérdida frecuente de conexión WiFi.
+**Impacto:** mayor tiempo de respuesta.
 
----
+### 5. Baja calidad de captura
 
-## 5. Inconsistencia en la Calidad de Captura y Precisión del OCR
-Debido a las limitaciones de la cámara del ESP32-CAM (sin autoenfoque y lente básico), podrían generarse imágenes de baja calidad por vibraciones o reflejos.
+Limitaciones de cámara sin autoenfoque.
 
-**Impacto:**  
-Errores en el reconocimiento de placas y necesidad de registro manual.
+**Impacto:** registro manual adicional.
 
-**Señal temprana:**  
-Capturas borrosas o con poca iluminación.
+### 6. Problemas de concurrencia
+
+Errores de integración entre OCR y base de datos.
+
+**Impacto:** registros duplicados.
 
 ---
 
-## 6. Sincronización de Datos y Concurrencia (AI - Base de Datos)
-Debido a la integración entre OCR y base de datos, errores de reconocimiento o múltiples solicitudes simultáneas podrían generar inconsistencias.
+## Riesgos Operativos
 
-**Impacto:**  
-Fallos en la experiencia del usuario o registros duplicados.
+### 7. Pruebas de carga insuficientes
 
-**Señal temprana:**  
-Consultas a la base de datos que no devuelven resultados correctos.
+El sistema podría colapsar bajo alta demanda.
 
----
+### 8. Diferencia entre entorno real y pruebas
 
-# Riesgos Operativos
+Interfaces no optimizadas para dispositivos móviles.
 
-## 7. Cobertura Insuficiente en Pruebas de Carga
-Si el entorno de pruebas no simula adecuadamente la demanda real, el sistema podría ralentizarse o colapsar.
+### 9. Edge cases de inventario
 
-**Impacto:**  
-Cuellos de botella en la atención del taller.
+Escenarios no cubiertos en pruebas.
 
-**Señal temprana:**  
-Tiempos de carga superiores a **5 segundos** o errores **Time-out** con más de **10 peticiones simultáneas**.
+### 10. Interfaz compleja
 
----
+Usuarios con poca experiencia tecnológica.
 
-## 8. Discrepancia entre el Entorno de Pruebas y el Hardware Real
-Las pruebas en computadores de escritorio podrían no reflejar el comportamiento en dispositivos móviles usados por los mecánicos.
+### 11. Lentitud en interfaz
 
-**Impacto:**  
-Baja adopción del sistema.
+Demasiadas consultas al backend.
 
-**Señal temprana:**  
-Botones pequeños, texto ilegible o feedback negativo en pruebas UAT.
+### 12. Compatibilidad con navegadores
+
+Errores en navegadores antiguos.
 
 ---
 
-## 9. Fugas de Flujo en Casos de Borde del Inventario
-Escenarios no contemplados en pruebas podrían generar inconsistencias en el manejo de inventario.
+## Riesgos Externos
 
-**Impacto:**  
-Descuadres entre stock físico y digital.
+### 13. Caída del proveedor de nube
 
-**Señal temprana:**  
-Valores negativos en el inventario.
+Indisponibilidad total del sistema.
 
----
+### 14. Cambios en APIs externas
 
-## 10. Interfaz compleja para usuarios del taller
-Una interfaz poco intuitiva podría dificultar el uso por parte de mecánicos o recepcionistas.
+Reprogramación necesaria.
 
-**Impacto:**  
-Errores en registros o retrasos en la atención.
+### 15. Ataques DDoS
 
-**Señal temprana:**  
-Usuarios que requieren asistencia frecuente.
-
----
-
-## 11. Lentitud de la interfaz en alta carga
-Muchas solicitudes al backend podrían ralentizar el sistema.
-
-**Impacto:**  
-Retrasos en la atención a clientes.
-
-**Señal temprana:**  
-Carga lenta de datos en el frontend.
-
----
-
-## 12. Problemas de compatibilidad con navegadores
-Diferentes navegadores o equipos antiguos podrían generar errores visuales.
-
-**Impacto:**  
-Funciones críticas no disponibles.
-
-**Señal temprana:**  
-Errores detectados en pruebas cross-browser.
-
----
-
-# Riesgos Externos
-
-## 13. Interrupción del Proveedor de Nube
-Fallos técnicos o desastres en centros de datos del proveedor podrían provocar la caída del sistema.
-
-**Impacto:**  
-Indisponibilidad total del sistema SIG-MOTOS.
-
-**Señal temprana:**  
-Alertas en el panel de salud del proveedor.
-
----
-
-## 14. Modificación de APIs de Terceros
-Cambios en servicios externos podrían afectar la integración del sistema.
-
-**Impacto:**  
-Reprogramación o aumento de costos.
-
-**Señal temprana:**  
-Comunicados de depreciación de versiones.
-
----
-
-## 15. Saturación de Red por Ataques DDoS
-Ataques externos podrían saturar el tráfico del sistema.
-
-**Impacto:**  
 Bloqueo del tráfico legítimo.
 
-**Señal temprana:**  
-Aumento anómalo de peticiones en los logs.
+---
+
+## Riesgos Humanos
+
+### 16. Retraso por compromisos académicos
+
+Impacto en tiempos de entrega.
+
+### 17. Desbalance de carga laboral
+
+Errores de desarrollo.
+
+### 18. Problemas de comunicación
+
+Duplicación de tareas.
 
 ---
 
-# Riesgos Humanos
+## 9. Interesados
 
-## 16. Retraso por compromisos académicos
-Los integrantes del equipo tienen múltiples responsabilidades académicas.
-
-**Impacto:**  
-Incremento del **25% en los tiempos de entrega**.
-
-**Señal temprana:**  
-Menos de **1 commit semanal por integrante**.
-
----
-
-## 17. Desbalance en la carga laboral
-Distribución desigual de tareas podría generar sobrecarga en algunos integrantes.
-
-**Impacto:**  
-Aumento del **30% en errores de código**.
-
-**Señal temprana:**  
-Pendientes acumulados en Trello.
-
----
-
-## 18. Fallas en comunicación asincrónica
-La comunicación mediante WhatsApp y GitHub podría generar malentendidos.
-
-**Impacto:**  
-Reducción del **20% en entregas semanales**.
-
-**Señal temprana:**  
-Issues duplicados o tareas repetidas.
-### 9. INTERESADOS
-
-1. **Empresas medianas/grandes talleres** (clientes)
-2. Mecánicos/usuarios finales
-3. **Dueño proyecto** (Profesor/Tutor)
+1. Empresas medianas y grandes de talleres
+2. Mecánicos y usuarios finales
+3. Profesor/Tutor del proyecto
 4. Universidad del Valle
 5. SGNP (patrocinador)
 6. Proveedores IoT
-7. Autoridades tránsito
-8. Clientes talleres
-9. Proveedores repuestos
+7. Autoridades de tránsito
+8. Clientes de talleres
+9. Proveedores de repuestos
 10. Comunidad GitHub
 
-### 10. HITOS PRINCIPALES *(Periodo 2026-1)*
+---
 
-| Hito | Fecha Esperada | Responsable |
-|------|----------------|-------------|
-| Prototipo OCR | 15/04/2026 | Joseph Herrera |
-| Beta web | 15/05/2026 | Juan Cuellar |
+## 10. Hitos Principales
+
+| Hito               | Fecha      | Responsable     |
+| ------------------ | ---------- | --------------- |
+| Prototipo OCR      | 15/04/2026 | Joseph Herrera  |
+| Beta web           | 15/05/2026 | Juan Cuellar    |
 | Pruebas integrales | 01/06/2026 | César Peñaranda |
-| Entrega final | **30/06/2026** | Samuel Escobar |
+| Entrega final      | 30/06/2026 | Samuel Escobar  |
 
-***
+---
 
-## APROBACIONES
+# Aprobaciones
 
-**________________________**  
-*Dueño del Proyecto (Profesor/Tutor)*  
-Fecha: ____/____/2026  
+---
 
-**Samuel Escobar Rivera (2266363)**  
-*Líder del Equipo de Desarrollo*  
-Fecha: ____/____/2026  
+**Dueño del Proyecto (Profesor/Tutor)**
+Fecha: ____ / ____ / 2026
 
-***
+Samuel Escobar Rivera (2266363)
+**Líder del Equipo de Desarrollo**
+Fecha: ____ / ____ / 2026
 
-> **Nota**: Acta oficial SIG-Motos **periodo académico 2026-1 (4 meses)**. [sig-motos](https://github.com/usuario/sig-motos) | v1.3 | 14 marzo 2026 | **Ajustes duración + roles actualizados**
+---
+
+Nota: Acta oficial del proyecto **SIG-Motos — Periodo académico 2026-1**
+Versión 1.3 — 14 marzo 2026
