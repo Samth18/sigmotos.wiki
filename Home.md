@@ -312,5 +312,6 @@ Definen las restricciones y atributos de calidad que debe cumplir el sistema.
 | **RNF-01** | Precisión > 95% | **Crítica** | Inconsistencia de datos |
 | **RNF-07** | Interfaz Responsive | **Media** | Baja adopción por mecánicos |
 
+
 Nota: Acta oficial del proyecto **SIG-Motos — Periodo académico 2026-1**
 Versión 1.3 — 14 marzo 2026
