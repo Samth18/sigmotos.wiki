@@ -102,18 +102,7 @@ La desconexión entre la llegada del vehículo y la gestión digital de los dato
 | Tecnología  | Microservicios + seguridad         |
 
 ---
-
-## 7. Riesgos Principales
-
-| Riesgo                | Impacto                    | Probabilidad | Dueño          | Mitigación         |
-| --------------------- | -------------------------- | ------------ | -------------- | ------------------ |
-| Retraso académico     | Incumplimiento del periodo | Alta         | Samuel Escobar | Hitos semanales    |
-| Fallo Wi-Fi           | Retraso IoT                | Media        | Joseph Herrera | Testing local      |
-| Sobrecarga del equipo | Baja calidad de código     | Media        | Juan Pérez     | Rotación de tareas |
-
----
-
-## 8. Matriz de Identificación de Riesgos
+## 7. Matriz de Identificación de Riesgos
 
 | #  | Categoría  | Riesgo                                 | Impacto Cuantificable      | Señal Temprana                 |
 | -- | ---------- | -------------------------------------- | -------------------------- | ------------------------------ |
@@ -242,7 +231,7 @@ Duplicación de tareas.
 
 ---
 
-## 9. Interesados
+## 8. Interesados
 
 1. Empresas medianas y grandes de talleres
 2. Mecánicos y usuarios finales
@@ -257,7 +246,7 @@ Duplicación de tareas.
 
 ---
 
-## 10.Especificación de Requisitos - SIG-Motos
+## 9.Especificación de Requisitos - SIG-Motos
 
 Este documento detalla los requerimientos funcionales y no funcionales para el **Sistema Inteligente de Gestión para Talleres de Motos (SIG-Motos)**, alineados con los objetivos de automatización y eficiencia técnica del proyecto.
 
@@ -312,6 +301,3 @@ Definen las restricciones y atributos de calidad que debe cumplir el sistema.
 | **RNF-01** | Precisión > 95% | **Crítica** | Inconsistencia de datos |
 | **RNF-07** | Interfaz Responsive | **Media** | Baja adopción por mecánicos |
 
-
-Nota: Acta oficial del proyecto **SIG-Motos — Periodo académico 2026-1**
-Versión 1.3 — 14 marzo 2026
