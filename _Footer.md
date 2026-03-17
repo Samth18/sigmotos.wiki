@@ -5,3 +5,7 @@
        alt="EDT" 
        width="900">
 </p>
+
+
+Nota: Acta oficial del proyecto **SIG-Motos — Periodo académico 2026-1**
+Versión 1.3 — 17 marzo 2026
