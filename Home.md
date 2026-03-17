@@ -257,7 +257,7 @@ Duplicación de tareas.
 
 ---
 
-## 10. # Especificación de Requisitos - SIG-Motos
+## 10.Especificación de Requisitos - SIG-Motos
 
 Este documento detalla los requerimientos funcionales y no funcionales para el **Sistema Inteligente de Gestión para Talleres de Motos (SIG-Motos)**, alineados con los objetivos de automatización y eficiencia técnica del proyecto.
 
