@@ -257,29 +257,60 @@ Duplicación de tareas.
 
 ---
 
-## 10. Hitos Principales
+## 10. # Especificación de Requisitos - SIG-Motos
 
-| Hito               | Fecha      | Responsable     |
-| ------------------ | ---------- | --------------- |
-| Prototipo OCR      | 15/04/2026 | Joseph Herrera  |
-| Beta web           | 15/05/2026 | Juan Cuellar    |
-| Pruebas integrales | 01/06/2026 | César Peñaranda |
-| Entrega final      | 30/06/2026 | Samuel Escobar  |
+Este documento detalla los requerimientos funcionales y no funcionales para el **Sistema Inteligente de Gestión para Talleres de Motos (SIG-Motos)**, alineados con los objetivos de automatización y eficiencia técnica del proyecto.
+
+## 1. Requisitos Funcionales (RF)
+Definen las funciones específicas que el sistema debe ser capaz de realizar.
+
+### 1.1 Módulo IoT y Visión Artificial
+* **RF-01: Captura de Imagen:** El sistema debe capturar automáticamente una imagen de la placa del vehículo mediante el módulo ESP32-CAM al detectar un ingreso.
+* **RF-02: Procesamiento OCR:** El sistema debe extraer los caracteres alfanuméricos de la imagen de la placa utilizando algoritmos de reconocimiento óptico de caracteres.
+* **RF-03: Consulta Automática de Historial:** Al identificar la placa, el sistema debe recuperar automáticamente el historial de mantenimientos y datos del propietario desde la base de datos.
+
+### 1.2 Gestión de Operaciones (Web)
+* **RF-04: Gestión de Órdenes de Trabajo:** El sistema debe permitir la creación, actualización y cierre de órdenes de servicio, vinculando mecánicos y tareas específicas.
+* **RF-05: Control de Inventario Dinámico:** El sistema debe descontar de forma automática los repuestos y suministros del inventario global una vez que se registren en una orden de servicio.
+* **RF-06: Registro de Clientes y Vehículos (CRM):** El sistema debe permitir el registro manual de nuevos clientes y motocicletas en caso de ser la primera visita al taller.
+* **RF-07: Seguimiento de Estados:** El sistema debe permitir visualizar el estado actual de cada vehículo en el taller (Ej: En diagnóstico, En reparación, Listo para entrega).
+
+### 1.3 Reportes y Analítica
+* **RF-08: Generación de Reportes de Ingresos:** El sistema debe generar informes sobre la facturación diaria, semanal y mensual del taller.
+* **RF-09: Alertas de Stock Crítico:** El sistema debe emitir notificaciones visuales cuando un producto del inventario alcance el nivel mínimo de existencias definido.
 
 ---
 
-# Aprobaciones
+## 2. Requisitos No Funcionales (RNF)
+Definen las restricciones y atributos de calidad que debe cumplir el sistema.
+
+### 2.1 Eficiencia y Desempeño
+* **RNF-01: Precisión del OCR:** El sistema debe garantizar una tasa de éxito en el reconocimiento de placas superior al **95%** en condiciones de iluminación adecuadas.
+* **RNF-02: Tiempo de Respuesta:** La identificación de la placa y la carga de datos del vehículo en la interfaz web no debe superar los **2 segundos**.
+* **RNF-03: Concurrencia:** El backend debe ser capaz de procesar al menos 10 peticiones simultáneas de actualización de estado sin degradación del servicio.
+
+### 2.2 Calidad Técnica y Desarrollo
+* **RNF-04: Cobertura de Código:** Siguiendo la metodología XP, el proyecto debe mantener una cobertura de pruebas unitarias mínima del **85%**.
+* **RNF-05: Arquitectura de Microservicios:** El sistema debe estar desacoplado en microservicios para permitir escalabilidad independiente de los módulos (OCR, Inventario, Usuarios).
+* **RNF-06: Pipeline CI/CD:** El repositorio debe contar con integración y despliegue continuo para asegurar que cada commit pase las pruebas de calidad antes de integrarse.
+
+### 2.3 Usabilidad y Seguridad
+* **RNF-07: Interfaz Web Responsive:** La aplicación debe ser completamente funcional y adaptable a dispositivos móviles, tablets y computadores de escritorio.
+* **RNF-08: Autenticación y Autorización:** El acceso al sistema debe estar restringido mediante tokens (JWT) y roles definidos (Administrador, Recepcionista, Mecánico).
+* **RNF-09: Disponibilidad:** El sistema debe estar desplegado en un entorno de nube que garantice una disponibilidad del 99% durante las horas de operación comercial.
 
 ---
 
-**Dueño del Proyecto (Profesor/Tutor)**
-Fecha: ____ / ____ / 2026
+## 3. Matriz de Prioridad de Requisitos
 
-Samuel Escobar Rivera (2266363)
-**Líder del Equipo de Desarrollo**
-Fecha: ____ / ____ / 2026
-
----
+| ID | Nombre del Requisito | Prioridad | Riesgo Asociado |
+| :--- | :--- | :--- | :--- |
+| **RF-01** | Captura IoT | **Crítica** | Limitaciones hardware ESP32 |
+| **RF-02** | Procesamiento OCR | **Crítica** | Baja precisión en placas sucias |
+| **RF-04** | Gestión de Órdenes | **Alta** | Errores en flujo de negocio |
+| **RF-05** | Control de Inventario | **Alta** | Descuadre de stock físico |
+| **RNF-01** | Precisión > 95% | **Crítica** | Inconsistencia de datos |
+| **RNF-07** | Interfaz Responsive | **Media** | Baja adopción por mecánicos |
 
 Nota: Acta oficial del proyecto **SIG-Motos — Periodo académico 2026-1**
 Versión 1.3 — 14 marzo 2026
