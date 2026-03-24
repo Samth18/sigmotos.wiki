@@ -11,7 +11,7 @@
 ### 2. Estructura organizacional (obs)
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/953bc8e7-4c06-466a-ab11-8455ff9fcaaf" 
+  <img src="https://github.com/user-attachments/assets/40860798-272e-41d5-af62-71468ee11b0b" 
        alt="Estructura Organizacional" 
        width="900">
 </p>
