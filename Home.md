@@ -302,10 +302,13 @@ Definen las restricciones y atributos de calidad que debe cumplir el sistema.
 | **RNF-07** | Interfaz Responsive | **Media** | Baja adopción por mecánicos |
 
 ## 10. Diagrama de Red 
-# 📊 Diagrama de Red PERT — Proyecto SIG-Motos
+# Diagrama de Red PERT — Proyecto SIG-Motos
 
 ##  Descripción
 Este diagrama PERT representa la planificación del proyecto SIG-Motos, considerando dependencias entre actividades, tiempos estimados mediante técnica PERT y cálculo de ruta crítica.
+
+[Diagrama de Red]
+<img width="1571" height="531" alt="Diagrama sin título drawio (1)" src="https://github.com/user-attachments/assets/db58a9d6-612c-4adb-af1f-fc6152d1081c" />
 
 ---
 
