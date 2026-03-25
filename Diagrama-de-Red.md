@@ -5,7 +5,9 @@
 Este diagrama PERT representa la planificación del proyecto SIG-Motos, considerando dependencias entre actividades, tiempos estimados mediante técnica PERT y cálculo de ruta crítica.
 
 [Diagrama de Red]
-<img width="1400" height="1000" alt="Diagrama sin título drawio (1)" src="https://github.com/user-attachments/assets/db58a9d6-612c-4adb-af1f-fc6152d1081c" />
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/db58a9d6-612c-4adb-af1f-fc6152d1081c" width="900"/>
+</p>
 
 ---
 
