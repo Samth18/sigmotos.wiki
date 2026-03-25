@@ -31,10 +31,6 @@ Este diagrama PERT representa la planificación del proyecto SIG-Motos, consider
 | U | Documentación | T | 1.08 | 10.90 | 11.98 | 10.90 | 11.98 | 0 |
 
 ---
-## Diagrama de red
-![alt](url)
-
----
 
 ##  Ruta Crítica
 
