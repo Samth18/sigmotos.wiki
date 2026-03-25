@@ -304,12 +304,12 @@ Definen las restricciones y atributos de calidad que debe cumplir el sistema.
 ## 10. Diagrama de Red 
 # 📊 Diagrama de Red PERT — Proyecto SIG-Motos
 
-## 📌 Descripción
+##  Descripción
 Este diagrama PERT representa la planificación del proyecto SIG-Motos, considerando dependencias entre actividades, tiempos estimados mediante técnica PERT y cálculo de ruta crítica.
 
 ---
 
-## 🧮 Tabla de Actividades (PERT)
+##  Tabla de Actividades (PERT)
 
 | ID | Actividad | Predecesoras | TE (semanas) | ES | EF | LS | LF | Holgura |
 |----|----------|-------------|--------------|------|------|------|------|---------|
@@ -331,20 +331,24 @@ Este diagrama PERT representa la planificación del proyecto SIG-Motos, consider
 | U | Documentación | T | 1.08 | 10.90 | 11.98 | 10.90 | 11.98 | 0 |
 
 ---
+## Diagrama de red
+![alt](url)
 
-## 🔴 Ruta Crítica
+---
+
+##  Ruta Crítica
 
 A → B → C → H → I → Q → R → S → T → U
 
 ---
 
-## ⏱️ Duración del Proyecto
+##  Duración del Proyecto
 
 Duración total ≈ 11.98 semanas (~12 semanas)
 
 ---
 
-## 🟡 Holguras del Proyecto
+##  Holguras del Proyecto
 
 ### Actividades con holgura (no críticas)
 
@@ -359,7 +363,7 @@ Duración total ≈ 11.98 semanas (~12 semanas)
 
 ---
 
-## 📌 Interpretación
+##  Interpretación
 
 - Las actividades en la ruta crítica tienen holgura = 0  
 - Cualquier retraso en ellas afecta directamente la duración del proyecto  
@@ -367,7 +371,7 @@ Duración total ≈ 11.98 semanas (~12 semanas)
 
 ---
 
-## 🧠 Holgura Total del Proyecto
+##  Holgura Total del Proyecto
 
 Tiempo disponible: 13 semanas  
 Tiempo estimado: ~12 semanas  
@@ -375,7 +379,7 @@ Holgura global: ~1 semana
 
 ---
 
-## 📎 Conclusión
+##  Conclusión
 
 El proyecto SIG-Motos presenta:
 
