@@ -1,0 +1,7 @@
+| Entregable | Descripción del Entregable | Criterio de Aceptación | Responsable | Prerrequisito |
+| :--- | :--- | :--- | :--- | :--- |
+| **Hardware IoT** | Entregar el dispositivo configurado para detectar el ingreso de la moto y capturar la placa. | Captura de imagen nítida y envío exitoso al servidor. | Equipo de desarrollo | Hardware disponible y Wi-Fi estable. |
+| **Servidor OCR** | Entregar el algoritmo de reconocimiento implementado para transformar imagen en texto. | Precisión > 95% y respuesta < 4 segundos. | Equipo de desarrollo | Recibir imágenes del ESP32. |
+| **Módulo Consulta** | Entregar la interfaz vinculada a la DB que muestre los datos del cliente al reconocer la placa. | Los datos en pantalla coinciden con el registro de la placa. | Equipo de desarrollo | Base de datos estructurada. |
+| **Inventario** | Entregar el sistema de stock que descuenta repuestos tras cada servicio. | Actualización en tiempo real y alertas de stock bajo. | Equipo de desarrollo | Registro de servicios finalizado. |
+| **Reportes** | Entregar herramienta para generar informes de servicios e ingresos en PDF/Excel. | Reportes precisos y descargables correctamente. | Equipo de desarrollo | Datos históricos almacenados. |
